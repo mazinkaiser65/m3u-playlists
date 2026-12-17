@@ -933,6 +933,8 @@ https://jmp2.uk/plu-6549337183595c000815ad05.m3u8
 https://jmp2.uk/plu-6aeb2344525f7ccedc0594c5.m3u8
 #EXTINF:-1 channel-id="69038c2ee0e0c5f8208c033a-gb" tvg-id="69038c2ee0e0c5f8208c033a" tvg-chno="369" tvg-name="Murdertown" tvg-logo="https://images.pluto.tv/channels/69038c2ee0e0c5f8208c033a/colorLogoPNG_1764182053634.png" group-title="United Kingdom",Murdertown
 https://jmp2.uk/plu-69038c2ee0e0c5f8208c033a.m3u8
+#EXTINF:-1 channel-id="6afb3e44365deb3f0203e1f2-us" tvg-id="6afb3e44365deb3f0203e1f2" tvg-chno="1085" tvg-name="Murdoch Mysteries" tvg-logo="https://images.pluto.tv/channels/6afb3e44365deb3f0203e1f2/colorLogoPNG_1797271693205.png" group-title="United States",Murdoch Mysteries
+https://jmp2.uk/plu-6afb3e44365deb3f0203e1f2.m3u8
 #EXTINF:-1 channel-id="6ad7a32a91d45be5658a50fa-us" tvg-id="6ad7a32a91d45be5658a50fa" tvg-chno="3108" tvg-name="Mysterious Worlds" tvg-logo="https://images.pluto.tv/channels/6ad7a32a91d45be5658a50fa/colorLogoPNG_1793382767636.png" group-title="United States",Mysterious Worlds
 https://jmp2.uk/plu-6ad7a32a91d45be5658a50fa.m3u8
 #EXTINF:-1 channel-id="61c4a09d6c959f0007189c93-gb" tvg-id="61c4a09d6c959f0007189c93" tvg-chno="800" tvg-name="Mystery TV" tvg-logo="https://images.pluto.tv/channels/61c4a09d6c959f0007189c93/colorLogoPNG.png" group-title="United Kingdom",Mystery TV
@@ -1747,6 +1749,8 @@ https://jmp2.uk/plu-6532e8342cf13100083b404c.m3u8
 https://jmp2.uk/plu-6532e7fa045c3d0008514ca7.m3u8
 #EXTINF:-1 channel-id="61e9af6bfbbcc6000700119b-us" tvg-id="61e9af6bfbbcc6000700119b" tvg-chno="2620" tvg-name="WeatherNation Los Angeles" tvg-logo="https://images.pluto.tv/channels/61e9af6bfbbcc6000700119b/colorLogoPNG.png" group-title="United States",WeatherNation Los Angeles
 https://jmp2.uk/plu-61e9af6bfbbcc6000700119b.m3u8
+#EXTINF:-1 channel-id="6afc7b4b5db95e3dace4712e-us" tvg-id="6afc7b4b5db95e3dace4712e" tvg-chno="1072" tvg-name="Weeds & Nurse Jackie" tvg-logo="https://images.pluto.tv/channels/6afc7b4b5db95e3dace4712e/colorLogoPNG_1796315885737.png" group-title="United States",Weeds & Nurse Jackie
+https://jmp2.uk/plu-6afc7b4b5db95e3dace4712e.m3u8
 #EXTINF:-1 channel-id="688a44cf5d73ec0a3f49718b-ca" tvg-id="688a44cf5d73ec0a3f49718b" tvg-chno="620" tvg-name="Weeds / Nurse Jackie" tvg-logo="https://images.pluto.tv/channels/688a44cf5d73ec0a3f49718b/colorLogoPNG_1756145413989.png" group-title="Canada",Weeds / Nurse Jackie
 https://jmp2.uk/plu-688a44cf5d73ec0a3f49718b.m3u8
 #EXTINF:-1 channel-id="5e8df4bc16e34700077e77d3-us" tvg-id="5e8df4bc16e34700077e77d3" tvg-chno="791" tvg-name="Western TV" tvg-logo="https://images.pluto.tv/channels/5e8df4bc16e34700077e77d3/colorLogoPNG.png" group-title="United States",Western TV
