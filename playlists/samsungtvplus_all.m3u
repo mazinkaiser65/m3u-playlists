@@ -1969,6 +1969,8 @@ https://jmp2.uk/stvp-GB300007J7
 https://jmp2.uk/stvp-GB3000061H
 #EXTINF:-1 channel-id="GBBD1100009M9-gb" tvg-id="GBBD1100009M9" tvg-chno="4096" tvg-name="So…Real" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD1100009M9_20260317T034230SQUARE.png&h=250" group-title="United Kingdom",So…Real
 https://jmp2.uk/stvp-GBBD1100009M9
+#EXTINF:-1 channel-id="GB3800007C5-gb" tvg-id="GB3800007C5" tvg-chno="4508" tvg-name="Space Live" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB3800007C5_20260901T102539SQUARE.png&h=250" group-title="United Kingdom",Space Live
+https://jmp2.uk/stvp-GB3800007C5
 #EXTINF:-1 channel-id="GBAJ400042T1-gb" tvg-id="GBAJ400042T1" tvg-chno="4892" tvg-name="Sparkle Movies" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBAJ400042T1_20250107T025804SQUARE.png&h=250" group-title="United Kingdom",Sparkle Movies
 https://jmp2.uk/stvp-GBAJ400042T1
 #EXTINF:-1 channel-id="GB380000473-gb" tvg-id="GB380000473" tvg-chno="4616" tvg-name="Sports First TV" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB380000473_20260622T064057SQUARE.png&h=250" group-title="United Kingdom",Sports First TV
@@ -8345,8 +8347,34 @@ https://jmp2.uk/stvp-DE300003AV
 https://jmp2.uk/stvp-ES300003D4
 #EXTINF:-1 channel-id="IN3800008CX-in" tvg-id="IN3800008CX" tvg-chno="1103" tvg-name="South Station" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3800008CX_20260805T004021SQUARE.png&h=250" group-title="India",South Station
 https://jmp2.uk/stvp-IN3800008CX
+#EXTINF:-1 channel-id="AT800002IP-at" tvg-id="AT800002IP" tvg-chno="4508" tvg-name="Space Live" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT800002IP_20260901T053029SQUARE.png&h=250" group-title="Austria",Space Live
+https://jmp2.uk/stvp-AT800002IP
+#EXTINF:-1 channel-id="AU200052WX-au" tvg-id="AU200052WX" tvg-chno="1900" tvg-name="Space Live" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU200052WX_20260812T041154SQUARE.png&h=250" group-title="Australia",Space Live
+https://jmp2.uk/stvp-AU200052WX
+#EXTINF:-1 channel-id="BE8000011Z-be" tvg-id="BE8000011Z" tvg-chno="4508" tvg-name="Space Live" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE8000011Z_20260901T053128SQUARE.png&h=250" group-title="BE",Space Live
+https://jmp2.uk/stvp-BE8000011Z
 #EXTINF:-1 channel-id="BR4400003J1-br" tvg-id="BR4400003J1" tvg-chno="99999" tvg-name="Space Live" tvg-logo="" group-title="Brazil",Space Live
 https://jmp2.uk/stvp-BR4400003J1
+#EXTINF:-1 channel-id="CH800002JA-ch" tvg-id="CH800002JA" tvg-chno="4508" tvg-name="Space Live" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH800002JA_20260901T053333SQUARE.png&h=250" group-title="Switzerland",Space Live
+https://jmp2.uk/stvp-CH800002JA
+#EXTINF:-1 channel-id="DE8000012L-de" tvg-id="DE8000012L" tvg-chno="4508" tvg-name="Space Live" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE8000012L_20260901T053605SQUARE.png&h=250" group-title="Germany",Space Live
+https://jmp2.uk/stvp-DE8000012L
+#EXTINF:-1 channel-id="ES7000088K-es" tvg-id="ES7000088K" tvg-chno="4508" tvg-name="Space Live" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES7000088K_20260901T054146SQUARE.png&h=250" group-title="Spain",Space Live
+https://jmp2.uk/stvp-ES7000088K
+#EXTINF:-1 channel-id="FR70000695-fr" tvg-id="FR70000695" tvg-chno="4508" tvg-name="Space Live" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR70000695_20260901T054524SQUARE.png&h=250" group-title="France",Space Live
+https://jmp2.uk/stvp-FR70000695
+#EXTINF:-1 channel-id="IT700009BQ-it" tvg-id="IT700009BQ" tvg-chno="4508" tvg-name="Space Live" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT700009BQ_20260901T055034SQUARE.png&h=250" group-title="Italy",Space Live
+https://jmp2.uk/stvp-IT700009BQ
+#EXTINF:-1 channel-id="LU800001NG-lu" tvg-id="LU800001NG" tvg-chno="4508" tvg-name="Space Live" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU800001NG_20260901T055129SQUARE.png&h=250" group-title="LU",Space Live
+https://jmp2.uk/stvp-LU800001NG
+#EXTINF:-1 channel-id="MX1700004TL-mx" tvg-id="MX1700004TL" tvg-chno="2227" tvg-name="Space Live" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MX1700004TL_20260929T041525SQUARE.png&h=250" group-title="Mexico",Space Live
+https://jmp2.uk/stvp-MX1700004TL
+#EXTINF:-1 channel-id="NL8000015R-nl" tvg-id="NL8000015R" tvg-chno="4508" tvg-name="Space Live" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL8000015R_20260901T055330SQUARE.png&h=250" group-title="NL",Space Live
+https://jmp2.uk/stvp-NL8000015R
+#EXTINF:-1 channel-id="NZ4600003GM-nz" tvg-id="NZ4600003GM" tvg-chno="1900" tvg-name="Space Live" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZ4600003GM_20260812T033940SQUARE.png&h=250" group-title="NZ",Space Live
+https://jmp2.uk/stvp-NZ4600003GM
+#EXTINF:-1 channel-id="SE700011GI-se" tvg-id="SE700011GI" tvg-chno="4508" tvg-name="Space Live" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE700011GI_20260901T055807SQUARE.png&h=250" group-title="Sweden",Space Live
+https://jmp2.uk/stvp-SE700011GI
 #EXTINF:-1 channel-id="AT430000288-at" tvg-id="AT430000288" tvg-chno="4894" tvg-name="Sparkle Movies" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT430000288_20251125T100543SQUARE.png&h=250" group-title="Austria",Sparkle Movies
 https://jmp2.uk/stvp-AT430000288
 #EXTINF:-1 channel-id="CH4300002NC-ch" tvg-id="CH4300002NC" tvg-chno="4894" tvg-name="Sparkle Movies" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH4300002NC_20251125T102230SQUARE.png&h=250" group-title="Switzerland",Sparkle Movies
