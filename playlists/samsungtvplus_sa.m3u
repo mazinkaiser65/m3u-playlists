@@ -7,6 +7,8 @@ https://jmp2.uk/stvp-SA23000016H
 https://jmp2.uk/stvp-SA9000011W
 #EXTINF:-1 channel-id="SA40000016Z" tvg-id="SA40000016Z" tvg-chno="4103" tvg-name="Bloomberg TV+" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA40000016Z_20260120T031536SQUARE.png&h=250" group-title="News",Bloomberg TV+
 https://jmp2.uk/stvp-SA40000016Z
+#EXTINF:-1 channel-id="SA2800006RE" tvg-id="SA2800006RE" tvg-chno="4113" tvg-name="CNBC Arabia" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA2800006RE_20260915T042138SQUARE.png&h=250" group-title="News",CNBC Arabia
+https://jmp2.uk/stvp-SA2800006RE
 #EXTINF:-1 channel-id="SA1400001N4" tvg-id="SA1400001N4" tvg-chno="4105" tvg-name="CNN Headlines International" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA1400001N4_20260929T042538SQUARE.png&h=250" group-title="News",CNN Headlines International
 https://jmp2.uk/stvp-SA1400001N4
 #EXTINF:-1 channel-id="SA1700001WJ" tvg-id="SA1700001WJ" tvg-chno="4135" tvg-name="Deal Or No Deal US" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA1700001WJ_20240624T124839SQUARE.png&h=250" group-title="Reality",Deal Or No Deal US
@@ -51,7 +53,7 @@ https://jmp2.uk/stvp-SA2200002YX
 https://jmp2.uk/stvp-SA400005XV
 #EXTINF:-1 channel-id="SA60000161" tvg-id="SA60000161" tvg-chno="4128" tvg-name="أفلام Z" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA60000161_20260512T060128SQUARE.png&h=250" group-title="Comedy",أفلام Z
 https://jmp2.uk/stvp-SA60000161
-#EXTINF:-1 channel-id="SA16000063O" tvg-id="SA16000063O" tvg-chno="4003" tvg-name="أكشن" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA16000063O_20261006T034441SQUARE.png&h=250" group-title="Horror",أكشن
+#EXTINF:-1 channel-id="SA16000063O" tvg-id="SA16000063O" tvg-chno="4003" tvg-name="أكشن" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA16000063O_20261006T034441SQUARE.png&h=250" group-title="Crime",أكشن
 https://jmp2.uk/stvp-SA16000063O
 #EXTINF:-1 channel-id="SA600002PB" tvg-id="SA600002PB" tvg-chno="4125" tvg-name="ألوان Z" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA600002PB_20250812T090930SQUARE.png&h=250" group-title="Drama",ألوان Z
 https://jmp2.uk/stvp-SA600002PB
@@ -59,7 +61,7 @@ https://jmp2.uk/stvp-SA600002PB
 https://jmp2.uk/stvp-SA400006EK
 #EXTINF:-1 channel-id="SA1600002WZ" tvg-id="SA1600002WZ" tvg-chno="4132" tvg-name="باب الحارة" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA1600002WZ_20260721T040921SQUARE.png&h=250" group-title="Drama",باب الحارة
 https://jmp2.uk/stvp-SA1600002WZ
-#EXTINF:-1 channel-id="SA2200009D2" tvg-id="SA2200009D2" tvg-chno="4036" tvg-name="حكايات" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA2200009D2_20250909T014653SQUARE.png&h=250" group-title="Drama",حكايات
+#EXTINF:-1 channel-id="SA2200009D2" tvg-id="SA2200009D2" tvg-chno="4036" tvg-name="حكايات" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA2200009D2_20250909T014653SQUARE.png&h=250" group-title="Entertainment",حكايات
 https://jmp2.uk/stvp-SA2200009D2
 #EXTINF:-1 channel-id="SA4000085P" tvg-id="SA4000085P" tvg-chno="4012" tvg-name="خليجيات" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA4000085P_20260310T032155SQUARE.png&h=250" group-title="Drama",خليجيات
 https://jmp2.uk/stvp-SA4000085P
@@ -67,23 +69,23 @@ https://jmp2.uk/stvp-SA4000085P
 https://jmp2.uk/stvp-SA22000083L
 #EXTINF:-1 channel-id="SA400009ME" tvg-id="SA400009ME" tvg-chno="4152" tvg-name="شاميات" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA400009ME_20260310T032159SQUARE.png&h=250" group-title="Drama",شاميات
 https://jmp2.uk/stvp-SA400009ME
-#EXTINF:-1 channel-id="SA1600004YK" tvg-id="SA1600004YK" tvg-chno="4013" tvg-name="شغف" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA1600004YK_20260721T040925SQUARE.png&h=250" group-title="Comedy",شغف
+#EXTINF:-1 channel-id="SA1600004YK" tvg-id="SA1600004YK" tvg-chno="4013" tvg-name="شغف" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA1600004YK_20260721T040925SQUARE.png&h=250" group-title="Drama",شغف
 https://jmp2.uk/stvp-SA1600004YK
 #EXTINF:-1 channel-id="SA3400002HE" tvg-id="SA3400002HE" tvg-chno="4402" tvg-name="عالم الجزيرة" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA3400002HE_20260127T040527SQUARE.png&h=250" group-title="Entertainment",عالم الجزيرة
 https://jmp2.uk/stvp-SA3400002HE
 #EXTINF:-1 channel-id="SA2200005EA" tvg-id="SA2200005EA" tvg-chno="4033" tvg-name="فوازير" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA2200005EA_20250909T014659SQUARE.png&h=250" group-title="Entertainment",فوازير
 https://jmp2.uk/stvp-SA2200005EA
-#EXTINF:-1 channel-id="SA2200006CF" tvg-id="SA2200006CF" tvg-chno="4616" tvg-name="كارتون" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA2200006CF_20250909T014702SQUARE.png&h=250" group-title="Entertainment",كارتون
+#EXTINF:-1 channel-id="SA2200006CF" tvg-id="SA2200006CF" tvg-chno="4616" tvg-name="كارتون" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA2200006CF_20250909T014702SQUARE.png&h=250" group-title="Kids",كارتون
 https://jmp2.uk/stvp-SA2200006CF
-#EXTINF:-1 channel-id="SA2200003FC" tvg-id="SA2200003FC" tvg-chno="4034" tvg-name="كلاسيكيات" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA2200003FC_20250909T014705SQUARE.png&h=250" group-title="Drama",كلاسيكيات
+#EXTINF:-1 channel-id="SA2200003FC" tvg-id="SA2200003FC" tvg-chno="4034" tvg-name="كلاسيكيات" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA2200003FC_20250909T014705SQUARE.png&h=250" group-title="Entertainment",كلاسيكيات
 https://jmp2.uk/stvp-SA2200003FC
 #EXTINF:-1 channel-id="SA400007OZ" tvg-id="SA400007OZ" tvg-chno="4011" tvg-name="كوميدي" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA400007OZ_20260310T032202SQUARE.png&h=250" group-title="Comedy",كوميدي
 https://jmp2.uk/stvp-SA400007OZ
-#EXTINF:-1 channel-id="SA2200007TT" tvg-id="SA2200007TT" tvg-chno="4032" tvg-name="ليالي الحلمية" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA2200007TT_20250909T014708SQUARE.png&h=250" group-title="Entertainment",ليالي الحلمية
+#EXTINF:-1 channel-id="SA2200007TT" tvg-id="SA2200007TT" tvg-chno="4032" tvg-name="ليالي الحلمية" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA2200007TT_20250909T014708SQUARE.png&h=250" group-title="Drama",ليالي الحلمية
 https://jmp2.uk/stvp-SA2200007TT
 #EXTINF:-1 channel-id="SA1600005LE" tvg-id="SA1600005LE" tvg-chno="4153" tvg-name="مسلسلات" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA1600005LE_20260721T040930SQUARE.png&h=250" group-title="Drama",مسلسلات
 https://jmp2.uk/stvp-SA1600005LE
-#EXTINF:-1 channel-id="SA2200004GU" tvg-id="SA2200004GU" tvg-chno="4035" tvg-name="نوستالجيا" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA2200004GU_20250909T014711SQUARE.png&h=250" group-title="Entertainment",نوستالجيا
+#EXTINF:-1 channel-id="SA2200004GU" tvg-id="SA2200004GU" tvg-chno="4035" tvg-name="نوستالجيا" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA2200004GU_20250909T014711SQUARE.png&h=250" group-title="Drama",نوستالجيا
 https://jmp2.uk/stvp-SA2200004GU
-#EXTINF:-1 channel-id="SA400004G5" tvg-id="SA400004G5" tvg-chno="4130" tvg-name="وياك" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA400004G5_20260721T040935SQUARE.png&h=250" group-title="Romance",وياك
+#EXTINF:-1 channel-id="SA400004G5" tvg-id="SA400004G5" tvg-chno="4130" tvg-name="وياك" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA400004G5_20260721T040935SQUARE.png&h=250" group-title="Drama",وياك
 https://jmp2.uk/stvp-SA400004G5
