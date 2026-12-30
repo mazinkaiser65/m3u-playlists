@@ -41,7 +41,7 @@ https://jmp2.uk/stvp-NZ4000008B3
 https://jmp2.uk/stvp-NZ2100024BH
 #EXTINF:-1 channel-id="NZBD2800003HM" tvg-id="NZBD2800003HM" tvg-chno="1000" tvg-name="Christmas Movies" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZBD2800003HM_20261117T052415SQUARE.png&h=250" group-title="Movies",Christmas Movies
 https://jmp2.uk/stvp-NZBD2800003HM
-#EXTINF:-1 channel-id="NZ39000014S" tvg-id="NZ39000014S" tvg-chno="" tvg-name="Christmas Vibes" tvg-logo="" group-title="Entertainment",Christmas Vibes
+#EXTINF:-1 channel-id="NZ39000014S" tvg-id="NZ39000014S" tvg-chno="1916" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/NZ39000014S_20261201T052151.png" group-title="Entertainment",Christmas Vibes
 https://jmp2.uk/stvp-NZ39000014S
 #EXTINF:-1 channel-id="NZ1700007B5" tvg-id="NZ1700007B5" tvg-chno="1700" tvg-name="CJ ENM K-Food & Travel" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZ1700007B5_20260915T040835SQUARE.png&h=250" group-title="International",CJ ENM K-Food & Travel
 https://jmp2.uk/stvp-NZ1700007B5
@@ -59,7 +59,7 @@ https://jmp2.uk/stvp-NZ900004SB
 https://jmp2.uk/stvp-NZBD3800002IE
 #EXTINF:-1 channel-id="NZ3400008V0" tvg-id="NZ3400008V0" tvg-chno="1255" tvg-name="COPS" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZ3400008V0_20261020T052512SQUARE.png&h=250" group-title="Reality",COPS
 https://jmp2.uk/stvp-NZ3400008V0
-#EXTINF:-1 channel-id="NZ34000092S" tvg-id="NZ34000092S" tvg-chno="" tvg-name="COPS Reloaded" tvg-logo="" group-title="Crime",COPS Reloaded
+#EXTINF:-1 channel-id="NZ34000092S" tvg-id="NZ34000092S" tvg-chno="1279" tvg-name="COPS Reloaded" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/NZ34000092S_20261201T052144.png" group-title="Crime",COPS Reloaded
 https://jmp2.uk/stvp-NZ34000092S
 #EXTINF:-1 channel-id="NZBD3400001ME" tvg-id="NZBD3400001ME" tvg-chno="1459" tvg-name="Cricket Gold" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZBD3400001ME_20260812T031317SQUARE.png&h=250" group-title="Sports",Cricket Gold
 https://jmp2.uk/stvp-NZBD3400001ME
@@ -175,7 +175,7 @@ https://jmp2.uk/stvp-NZBC900012S2
 https://jmp2.uk/stvp-NZBC900011J9
 #EXTINF:-1 channel-id="NZ14000070U" tvg-id="NZ14000070U" tvg-chno="1911" tvg-name="Island Vibes" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZ14000070U_20260812T033639SQUARE.png&h=250" group-title="Ambient",Island Vibes
 https://jmp2.uk/stvp-NZ14000070U
-#EXTINF:-1 channel-id="NZ3400012WK" tvg-id="NZ3400012WK" tvg-chno="" tvg-name="Jail" tvg-logo="" group-title="Crime",Jail
+#EXTINF:-1 channel-id="NZ3400012WK" tvg-id="NZ3400012WK" tvg-chno="1282" tvg-name="Jail" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/NZ3400012WK_20261201T052206.png" group-title="Crime",Jail
 https://jmp2.uk/stvp-NZ3400012WK
 #EXTINF:-1 channel-id="NZ5000003UE" tvg-id="NZ5000003UE" tvg-chno="1145" tvg-name="Just For Laughs Stand Up" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZ5000003UE_20260915T040913SQUARE.png&h=250" group-title="Entertainment",Just For Laughs Stand Up
 https://jmp2.uk/stvp-NZ5000003UE

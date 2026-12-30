@@ -59,7 +59,7 @@ https://jmp2.uk/stvp-MXBD3900019D5
 https://jmp2.uk/stvp-MXBB26000139B
 #EXTINF:-1 channel-id="MX42000038S" tvg-id="MX42000038S" tvg-chno="2342" tvg-name="CG MMA En Español" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MX42000038S_20260311T004728SQUARE.png&h=250" group-title="Deportes",CG MMA En Español
 https://jmp2.uk/stvp-MX42000038S
-#EXTINF:-1 channel-id="MX470000172" tvg-id="MX470000172" tvg-chno="" tvg-name="Christmas Vibes" tvg-logo="" group-title="Entertainment",Christmas Vibes
+#EXTINF:-1 channel-id="MX470000172" tvg-id="MX470000172" tvg-chno="2210" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/MX470000172_20261201T052612.png" group-title="Entertainment",Christmas Vibes
 https://jmp2.uk/stvp-MX470000172
 #EXTINF:-1 channel-id="MXBB2600023J6" tvg-id="MXBB2600023J6" tvg-chno="2713" tvg-name="CiND!E TV" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MXBB2600023J6_20260311T004726SQUARE.png&h=250" group-title="Películas",CiND!E TV
 https://jmp2.uk/stvp-MXBB2600023J6
@@ -141,13 +141,13 @@ https://jmp2.uk/stvp-MXBD1700006QJ
 https://jmp2.uk/stvp-MXBD3900003K4
 #EXTINF:-1 channel-id="MXBD1700001BO" tvg-id="MXBD1700001BO" tvg-chno="2705" tvg-name="Grjngo - Películas Del Oeste" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MXBD1700001BO_20260128T011411SQUARE.png&h=250" group-title="Películas",Grjngo - Películas Del Oeste
 https://jmp2.uk/stvp-MXBD1700001BO
-#EXTINF:-1 channel-id="MX1500012FL" tvg-id="MX1500012FL" tvg-chno="" tvg-name="Heartland" tvg-logo="" group-title="Drama",Heartland
+#EXTINF:-1 channel-id="MX1500012FL" tvg-id="MX1500012FL" tvg-chno="2560" tvg-name="Heartland" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/MX1500012FL_20260422T005808.png" group-title="Drama",Heartland
 https://jmp2.uk/stvp-MX1500012FL
 #EXTINF:-1 channel-id="MX3200006S7" tvg-id="MX3200006S7" tvg-chno="2178" tvg-name="Hermanos a la Obra" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MX3200006S7_20261117T052254SQUARE.png&h=250" group-title="Estilo de Vida",Hermanos a la Obra
 https://jmp2.uk/stvp-MX3200006S7
 #EXTINF:-1 channel-id="MXBB2600017BW" tvg-id="MXBB2600017BW" tvg-chno="2442" tvg-name="Hits Mexicanos" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MXBB2600017BW_20260128T011418SQUARE.png&h=250" group-title="Música",Hits Mexicanos
 https://jmp2.uk/stvp-MXBB2600017BW
-#EXTINF:-1 channel-id="MX47000026H" tvg-id="MX47000026H" tvg-chno="" tvg-name="Holiday Fireplace Vibes" tvg-logo="" group-title="Entertainment",Holiday Fireplace Vibes
+#EXTINF:-1 channel-id="MX47000026H" tvg-id="MX47000026H" tvg-chno="2211" tvg-name="Holiday Fireplace Vibes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/MX47000026H_20261201T052623.png" group-title="Entertainment",Holiday Fireplace Vibes
 https://jmp2.uk/stvp-MX47000026H
 #EXTINF:-1 channel-id="MXBD1700005KU" tvg-id="MXBD1700005KU" tvg-chno="2185" tvg-name="Homeful en Español" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MXBD1700005KU_20260128T011132SQUARE.png&h=250" group-title="Estilo de Vida",Homeful en Español
 https://jmp2.uk/stvp-MXBD1700005KU
@@ -159,7 +159,7 @@ https://jmp2.uk/stvp-MXBC3800006MQ
 https://jmp2.uk/stvp-MX1100016ZF
 #EXTINF:-1 channel-id="MX36000217N" tvg-id="MX36000217N" tvg-chno="2632" tvg-name="Jail en Español" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MX36000217N_20261117T052300SQUARE.png&h=250" group-title="Crimen y Misterio",Jail en Español
 https://jmp2.uk/stvp-MX36000217N
-#EXTINF:-1 channel-id="MX43000030G" tvg-id="MX43000030G" tvg-chno="" tvg-name="Jorge Ramos: Así Veo las Cosas" tvg-logo="" group-title="Entertainment",Jorge Ramos: Así Veo las Cosas
+#EXTINF:-1 channel-id="MX43000030G" tvg-id="MX43000030G" tvg-chno="2057" tvg-name="Jorge Ramos: Así Veo las Cosas" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/MX43000030G_20261201T052630.png" group-title="Entertainment",Jorge Ramos: Así Veo las Cosas
 https://jmp2.uk/stvp-MX43000030G
 #EXTINF:-1 channel-id="MXBC300015AC" tvg-id="MXBC300015AC" tvg-chno="2505" tvg-name="Just for Laughs Gags" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MXBC300015AC_20260128T010952SQUARE.png&h=250" group-title="Humor",Just for Laughs Gags
 https://jmp2.uk/stvp-MXBC300015AC
@@ -267,7 +267,7 @@ https://jmp2.uk/stvp-MX15000015O
 https://jmp2.uk/stvp-MXBA490010167
 #EXTINF:-1 channel-id="MXBD390001449" tvg-id="MXBD390001449" tvg-chno="2722" tvg-name="Romance Channel" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MXBD390001449_20260128T011452SQUARE.png&h=250" group-title="Películas",Romance Channel
 https://jmp2.uk/stvp-MXBD390001449
-#EXTINF:-1 channel-id="MX1400004VG" tvg-id="MX1400004VG" tvg-chno="" tvg-name="Rookie Blue" tvg-logo="" group-title="Action",Rookie Blue
+#EXTINF:-1 channel-id="MX1400004VG" tvg-id="MX1400004VG" tvg-chno="2545" tvg-name="Rookie Blue" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/MX1400004VG_20260422T005818.png" group-title="Action",Rookie Blue
 https://jmp2.uk/stvp-MX1400004VG
 #EXTINF:-1 channel-id="MX3000090B" tvg-id="MX3000090B" tvg-chno="2251" tvg-name="Rosita Fresita" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MX3000090B_20260128T010835SQUARE.png&h=250" group-title="Infantil",Rosita Fresita
 https://jmp2.uk/stvp-MX3000090B

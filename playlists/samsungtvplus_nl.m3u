@@ -1,7 +1,7 @@
 #EXTM3U url-tvg="https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/nl.xml.gz"
 #EXTINF:-1 channel-id="NL2600005ZL" tvg-id="NL2600005ZL" tvg-chno="4852" tvg-name="100% Kerstmis - Rakuten TV" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL2600005ZL_20261006T143838SQUARE.png&h=250" group-title="Films",100% Kerstmis - Rakuten TV
 https://jmp2.uk/stvp-NL2600005ZL
-#EXTINF:-1 channel-id="NL440000212" tvg-id="NL440000212" tvg-chno="" tvg-name="100% NL Clips" tvg-logo="" group-title="Music",100% NL Clips
+#EXTINF:-1 channel-id="NL440000212" tvg-id="NL440000212" tvg-chno="4731" tvg-name="100% NL Clips" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL440000212_20261201T054347.png" group-title="Music",100% NL Clips
 https://jmp2.uk/stvp-NL440000212
 #EXTINF:-1 channel-id="NLBC3900001UH" tvg-id="NLBC3900001UH" tvg-chno="4215" tvg-name="5-Minuten Knutselen" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBC3900001UH_20250114T081533SQUARE.png&h=250" group-title="Entertainment",5-Minuten Knutselen
 https://jmp2.uk/stvp-NLBC3900001UH
@@ -11,7 +11,7 @@ https://jmp2.uk/stvp-NL26000021W
 https://jmp2.uk/stvp-NLBD2300001K7
 #EXTINF:-1 channel-id="NLBD1000004KE" tvg-id="NLBD1000004KE" tvg-chno="4490" tvg-name="Adventure Earth" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBD1000004KE_20250722T005427SQUARE.png&h=250" group-title="Documentaires",Adventure Earth
 https://jmp2.uk/stvp-NLBD1000004KE
-#EXTINF:-1 channel-id="NL4200001G5" tvg-id="NL4200001G5" tvg-chno="" tvg-name="Antiques Roadshow" tvg-logo="" group-title="TV Plus",Antiques Roadshow
+#EXTINF:-1 channel-id="NL4200001G5" tvg-id="NL4200001G5" tvg-chno="4088" tvg-name="Antiques Roadshow" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL4200001G5_20261201T054354.png" group-title="TV Plus",Antiques Roadshow
 https://jmp2.uk/stvp-NL4200001G5
 #EXTINF:-1 channel-id="NLBB16000073H" tvg-id="NLBB16000073H" tvg-chno="4247" tvg-name="Are We There Yet?" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBB16000073H_20250114T081538SQUARE.png&h=250" group-title="Serie",Are We There Yet?
 https://jmp2.uk/stvp-NLBB16000073H
@@ -49,7 +49,7 @@ https://jmp2.uk/stvp-NL3300003E2
 https://jmp2.uk/stvp-NL2000002WC
 #EXTINF:-1 channel-id="NL3300009LC" tvg-id="NL3300009LC" tvg-chno="4005" tvg-name="Chateau Meiland" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL3300009LC_20260707T053345SQUARE.png&h=250" group-title="Entertainment",Chateau Meiland
 https://jmp2.uk/stvp-NL3300009LC
-#EXTINF:-1 channel-id="NL4100003LQ" tvg-id="NL4100003LQ" tvg-chno="" tvg-name="Christmas Vibes" tvg-logo="" group-title="Entertainment",Christmas Vibes
+#EXTINF:-1 channel-id="NL4100003LQ" tvg-id="NL4100003LQ" tvg-chno="4760" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL4100003LQ_20261201T054400.png" group-title="Entertainment",Christmas Vibes
 https://jmp2.uk/stvp-NL4100003LQ
 #EXTINF:-1 channel-id="NL1700002J8" tvg-id="NL1700002J8" tvg-chno="4521" tvg-name="CJ ENM K-Food & Travel" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL1700002J8_20260915T042027SQUARE.png&h=250" group-title="Food & Travel",CJ ENM K-Food & Travel
 https://jmp2.uk/stvp-NL1700002J8
@@ -79,7 +79,7 @@ https://jmp2.uk/stvp-NLBB700001FT
 https://jmp2.uk/stvp-NL2600010ZG
 #EXTINF:-1 channel-id="NL3800002I6" tvg-id="NL3800002I6" tvg-chno="4157" tvg-name="Dhar Mann TV" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL3800002I6_20251111T092143SQUARE.png&h=250" group-title="Entertainment",Dhar Mann TV
 https://jmp2.uk/stvp-NL3800002I6
-#EXTINF:-1 channel-id="NL4200002ZF" tvg-id="NL4200002ZF" tvg-chno="" tvg-name="Doctor Who" tvg-logo="" group-title="Drama",Doctor Who
+#EXTINF:-1 channel-id="NL4200002ZF" tvg-id="NL4200002ZF" tvg-chno="4251" tvg-name="Doctor Who" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL4200002ZF_20261201T054407.png" group-title="Drama",Doctor Who
 https://jmp2.uk/stvp-NL4200002ZF
 #EXTINF:-1 channel-id="NL2600008DA" tvg-id="NL2600008DA" tvg-chno="4433" tvg-name="Documentaires - Rakuten TV" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL2600008DA_20250114T081920SQUARE.png&h=250" group-title="Documentaires",Documentaires - Rakuten TV
 https://jmp2.uk/stvp-NL2600008DA
@@ -97,7 +97,7 @@ https://jmp2.uk/stvp-NL2700002KY
 https://jmp2.uk/stvp-NLBC47000050K
 #EXTINF:-1 channel-id="NL1300001A8" tvg-id="NL1300001A8" tvg-chno="4555" tvg-name="DW" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL1300001A8_20250902T003856SQUARE.png&h=250" group-title="News",DW
 https://jmp2.uk/stvp-NL1300001A8
-#EXTINF:-1 channel-id="NL3800003ZB" tvg-id="NL3800003ZB" tvg-chno="" tvg-name="Eastenders" tvg-logo="" group-title="Drama",Eastenders
+#EXTINF:-1 channel-id="NL3800003ZB" tvg-id="NL3800003ZB" tvg-chno="4263" tvg-name="Eastenders" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL3800003ZB_20261201T054413.png" group-title="Drama",Eastenders
 https://jmp2.uk/stvp-NL3800003ZB
 #EXTINF:-1 channel-id="NL700002P1" tvg-id="NL700002P1" tvg-chno="4747" tvg-name="ELEVN" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL700002P1_20260707T053327SQUARE.png&h=250" group-title="Muziek & Ambient",ELEVN
 https://jmp2.uk/stvp-NL700002P1
@@ -137,7 +137,7 @@ https://jmp2.uk/stvp-NLBB160000996
 https://jmp2.uk/stvp-NLBD4700001RH
 #EXTINF:-1 channel-id="NLBB600030CD" tvg-id="NLBB600030CD" tvg-chno="4424" tvg-name="History Hit" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBB600030CD_20250114T080906SQUARE.png&h=250" group-title="Documentaires",History Hit
 https://jmp2.uk/stvp-NLBB600030CD
-#EXTINF:-1 channel-id="NL41000042F" tvg-id="NL41000042F" tvg-chno="" tvg-name="Holiday Fireplace Vibes" tvg-logo="" group-title="Entertainment",Holiday Fireplace Vibes
+#EXTINF:-1 channel-id="NL41000042F" tvg-id="NL41000042F" tvg-chno="4759" tvg-name="Holiday Fireplace Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL41000042F_20261201T054419.png" group-title="Entertainment",Holiday Fireplace Vibes
 https://jmp2.uk/stvp-NL41000042F
 #EXTINF:-1 channel-id="NLBD1400001W6" tvg-id="NLBD1400001W6" tvg-chno="4002" tvg-name="Homes Under the Hammer" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBD1400001W6_20261110T044356SQUARE.png&h=250" group-title="Entertainment",Homes Under the Hammer
 https://jmp2.uk/stvp-NLBD1400001W6
@@ -163,7 +163,7 @@ https://jmp2.uk/stvp-NL1800004M3
 https://jmp2.uk/stvp-NLBB4900001BC
 #EXTINF:-1 channel-id="NLBC1100011NB" tvg-id="NLBC1100011NB" tvg-chno="4164" tvg-name="Just For Laughs" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBC1100011NB_20250114T081131SQUARE.png&h=250" group-title="Entertainment",Just For Laughs
 https://jmp2.uk/stvp-NLBC1100011NB
-#EXTINF:-1 channel-id="NL44000036T" tvg-id="NL44000036T" tvg-chno="" tvg-name="Keeping Up With..." tvg-logo="" group-title="Entertainment",Keeping Up With...
+#EXTINF:-1 channel-id="NL44000036T" tvg-id="NL44000036T" tvg-chno="4062" tvg-name="Keeping Up With..." tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL44000036T_20261215T041627.png" group-title="Entertainment",Keeping Up With...
 https://jmp2.uk/stvp-NL44000036T
 #EXTINF:-1 channel-id="NL2600007EW" tvg-id="NL2600007EW" tvg-chno="4907" tvg-name="Komedie - Rakuten TV" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL2600007EW_20260707T053433SQUARE.png&h=250" group-title="Films",Komedie - Rakuten TV
 https://jmp2.uk/stvp-NL2600007EW
@@ -177,7 +177,7 @@ https://jmp2.uk/stvp-NL4600001CU
 https://jmp2.uk/stvp-NLBD700005LM
 #EXTINF:-1 channel-id="NLBD47000028H" tvg-id="NLBD47000028H" tvg-chno="4413" tvg-name="MagellanTV Wildest" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBD47000028H_20251013T053648SQUARE.png&h=250" group-title="Documentaires",MagellanTV Wildest
 https://jmp2.uk/stvp-NLBD47000028H
-#EXTINF:-1 channel-id="NL1700005ZX" tvg-id="NL1700005ZX" tvg-chno="" tvg-name="Manchester City" tvg-logo="" group-title="Sports",Manchester City
+#EXTINF:-1 channel-id="NL1700005ZX" tvg-id="NL1700005ZX" tvg-chno="4640" tvg-name="Manchester City" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL1700005ZX_20261208T062010.png" group-title="Sports",Manchester City
 https://jmp2.uk/stvp-NL1700005ZX
 #EXTINF:-1 channel-id="NL4100001DR" tvg-id="NL4100001DR" tvg-chno="4202" tvg-name="Mark Rober TV" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL4100001DR_20251111T092146SQUARE.png&h=250" group-title="Entertainment",Mark Rober TV
 https://jmp2.uk/stvp-NL4100001DR
@@ -219,7 +219,7 @@ https://jmp2.uk/stvp-NL18000034D
 https://jmp2.uk/stvp-NL5100003SV
 #EXTINF:-1 channel-id="NLBC47000032B" tvg-id="NLBC47000032B" tvg-chno="4295" tvg-name="Real Crime" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBC47000032B_20250114T081555SQUARE.png&h=250" group-title="Crime",Real Crime
 https://jmp2.uk/stvp-NLBC47000032B
-#EXTINF:-1 channel-id="NL1800002NO" tvg-id="NL1800002NO" tvg-chno="" tvg-name="Real Emergency" tvg-logo="" group-title="Documentary",Real Emergency
+#EXTINF:-1 channel-id="NL1800002NO" tvg-id="NL1800002NO" tvg-chno="4237" tvg-name="Real Emergency" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL1800002NO_20261208T062024.png" group-title="Documentary",Real Emergency
 https://jmp2.uk/stvp-NL1800002NO
 #EXTINF:-1 channel-id="NL38000043I" tvg-id="NL38000043I" tvg-chno="4641" tvg-name="Real Madrid TV" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL38000043I_20261013T054438SQUARE.png&h=250" group-title="Voetbal",Real Madrid TV
 https://jmp2.uk/stvp-NL38000043I
@@ -245,15 +245,15 @@ https://jmp2.uk/stvp-NL20002700
 https://jmp2.uk/stvp-NL44000015D
 #EXTINF:-1 channel-id="NL3400002FR" tvg-id="NL3400002FR" tvg-chno="4573" tvg-name="Sky News International" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL3400002FR_20260324T035331SQUARE.png&h=250" group-title="News",Sky News International
 https://jmp2.uk/stvp-NL3400002FR
-#EXTINF:-1 channel-id="NL330000584" tvg-id="NL330000584" tvg-chno="" tvg-name="Slam Sets" tvg-logo="" group-title="Music",Slam Sets
+#EXTINF:-1 channel-id="NL330000584" tvg-id="NL330000584" tvg-chno="4739" tvg-name="Slam Sets" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL330000584_20261201T054426.png" group-title="Music",Slam Sets
 https://jmp2.uk/stvp-NL330000584
 #EXTINF:-1 channel-id="NL1000001HL" tvg-id="NL1000001HL" tvg-chno="4750" tvg-name="SMTOWN" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL1000001HL_20260929T042233SQUARE.png&h=250" group-title="Muziek & Ambient",SMTOWN
 https://jmp2.uk/stvp-NL1000001HL
-#EXTINF:-1 channel-id="NL3600003CQ" tvg-id="NL3600003CQ" tvg-chno="" tvg-name="Sony One Actie Hits" tvg-logo="" group-title="Entertainment",Sony One Actie Hits
+#EXTINF:-1 channel-id="NL3600003CQ" tvg-id="NL3600003CQ" tvg-chno="4996" tvg-name="Sony One Actie Hits" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL3600003CQ_20260528T053048.png" group-title="Entertainment",Sony One Actie Hits
 https://jmp2.uk/stvp-NL3600003CQ
 #EXTINF:-1 channel-id="NL3600002V0" tvg-id="NL3600002V0" tvg-chno="4905" tvg-name="Sony One Comedy Hits" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL3600002V0_20260915T042105SQUARE.png&h=250" group-title="Films",Sony One Comedy Hits
 https://jmp2.uk/stvp-NL3600002V0
-#EXTINF:-1 channel-id="NL3600004TF" tvg-id="NL3600004TF" tvg-chno="" tvg-name="Sony One Favorieten" tvg-logo="" group-title="Entertainment",Sony One Favorieten
+#EXTINF:-1 channel-id="NL3600004TF" tvg-id="NL3600004TF" tvg-chno="4250" tvg-name="Sony One Favorieten" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL3600004TF_20260421T124106.png" group-title="Entertainment",Sony One Favorieten
 https://jmp2.uk/stvp-NL3600004TF
 #EXTINF:-1 channel-id="NL8000015R" tvg-id="NL8000015R" tvg-chno="4508" tvg-name="Space Live" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL8000015R_20260901T055330SQUARE.png&h=250" group-title="Documentaires",Space Live
 https://jmp2.uk/stvp-NL8000015R
