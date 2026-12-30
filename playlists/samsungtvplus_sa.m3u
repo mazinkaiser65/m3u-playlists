@@ -57,8 +57,16 @@ https://jmp2.uk/stvp-SA60000161
 https://jmp2.uk/stvp-SA16000063O
 #EXTINF:-1 channel-id="SA600002PB" tvg-id="SA600002PB" tvg-chno="4125" tvg-name="ألوان Z" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA600002PB_20250812T090930SQUARE.png&h=250" group-title="ترفيه",ألوان Z
 https://jmp2.uk/stvp-SA600002PB
+#EXTINF:-1 channel-id="SA28000036I" tvg-id="SA28000036I" tvg-chno="4107" tvg-name="الحدث" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA28000036I_20260915T042149SQUARE.png&h=250" group-title="أخبار",الحدث
+https://jmp2.uk/stvp-SA28000036I
 #EXTINF:-1 channel-id="SA400006EK" tvg-id="SA400006EK" tvg-chno="4010" tvg-name="الزعيم" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA400006EK_20260310T032151SQUARE.png&h=250" group-title="ترفيه",الزعيم
 https://jmp2.uk/stvp-SA400006EK
+#EXTINF:-1 channel-id="SA280000583" tvg-id="SA280000583" tvg-chno="4109" tvg-name="الشرق للأخبار" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA280000583_20260915T042153SQUARE.png&h=250" group-title="أخبار",الشرق للأخبار
+https://jmp2.uk/stvp-SA280000583
+#EXTINF:-1 channel-id="SA2800002O7" tvg-id="SA2800002O7" tvg-chno="4001" tvg-name="العربية" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA2800002O7_20261006T034445SQUARE.png&h=250" group-title="أخبار",العربية
+https://jmp2.uk/stvp-SA2800002O7
+#EXTINF:-1 channel-id="SA2800004PT" tvg-id="SA2800004PT" tvg-chno="4100" tvg-name="المشهد" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA2800004PT_20261006T034449SQUARE.png&h=250" group-title="أخبار",المشهد
+https://jmp2.uk/stvp-SA2800004PT
 #EXTINF:-1 channel-id="SA1600002WZ" tvg-id="SA1600002WZ" tvg-chno="4132" tvg-name="باب الحارة" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA1600002WZ_20260721T040921SQUARE.png&h=250" group-title="مسلسلات",باب الحارة
 https://jmp2.uk/stvp-SA1600002WZ
 #EXTINF:-1 channel-id="SA2200009D2" tvg-id="SA2200009D2" tvg-chno="4036" tvg-name="حكايات" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA2200009D2_20250909T014653SQUARE.png&h=250" group-title="مسلسلات",حكايات
