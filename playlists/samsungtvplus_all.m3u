@@ -7409,6 +7409,8 @@ https://jmp2.uk/stvp-IN2500003JW
 https://jmp2.uk/stvp-AUBD1800013WT
 #EXTINF:-1 channel-id="NZBD1800003CO-nz" tvg-id="NZBD1800003CO" tvg-chno="1463" tvg-name="PowerNation" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZBD1800003CO_20260812T031744SQUARE.png" group-title="NZ",PowerNation
 https://jmp2.uk/stvp-NZBD1800003CO
+#EXTINF:-1 channel-id="TH3600011FI-th" tvg-id="TH3600011FI" tvg-chno="4006" tvg-name="PPTV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/TH3600011FI_20261110T044318SQUARE.png" group-title="TH",PPTV
+https://jmp2.uk/stvp-TH3600011FI
 #EXTINF:-1 channel-id="ATBD2500001A8-at" tvg-id="ATBD2500001A8" tvg-chno="4209" tvg-name="PR1DE free" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD2500001A8_20260210T035540SQUARE.png" group-title="Austria",PR1DE free
 https://jmp2.uk/stvp-ATBD2500001A8
 #EXTINF:-1 channel-id="CHBD2500001SY-ch" tvg-id="CHBD2500001SY" tvg-chno="4209" tvg-name="PR1DE free" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBD2500001SY_20260210T035625SQUARE.png" group-title="Switzerland",PR1DE free
@@ -7465,18 +7467,12 @@ https://jmp2.uk/stvp-LU2500004B4
 https://jmp2.uk/stvp-FRBD1900007PQ
 #EXTINF:-1 channel-id="CH16000070I-ch" tvg-id="CH16000070I" tvg-chno="4108" tvg-name="Qui Veut Gagner des Millions?" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH16000070I_20260622T063205SQUARE.png" group-title="Switzerland",Qui Veut Gagner des Millions?
 https://jmp2.uk/stvp-CH16000070I
-#EXTINF:-1 channel-id="BEBB7000096R-be" tvg-id="BEBB7000096R" tvg-chno="4748" tvg-name="Qwest TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BEBB7000096R_20250114T115511SQUARE.png" group-title="BE",Qwest TV
-https://jmp2.uk/stvp-BEBB7000096R
 #EXTINF:-1 channel-id="BRBA3800025VY-br" tvg-id="BRBA3800025VY" tvg-chno="2450" tvg-name="Qwest TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BRBA3800025VY_20260128T005546SQUARE.png" group-title="Brazil",Qwest TV
 https://jmp2.uk/stvp-BRBA3800025VY
 #EXTINF:-1 channel-id="INBA4900001DL-in" tvg-id="INBA4900001DL" tvg-chno="1624" tvg-name="Qwest TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBA4900001DL_20260623T012939SQUARE.png" group-title="India",Qwest TV
 https://jmp2.uk/stvp-INBA4900001DL
-#EXTINF:-1 channel-id="LUBB700009NS-lu" tvg-id="LUBB700009NS" tvg-chno="4748" tvg-name="Qwest TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LUBB700009NS_20250107T022322SQUARE.png" group-title="LU",Qwest TV
-https://jmp2.uk/stvp-LUBB700009NS
 #EXTINF:-1 channel-id="MXBC300001P3-mx" tvg-id="MXBC300001P3" tvg-chno="2454" tvg-name="Qwest TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MXBC300001P3_20260128T011446SQUARE.png" group-title="Mexico",Qwest TV
 https://jmp2.uk/stvp-MXBC300001P3
-#EXTINF:-1 channel-id="PTBB70000925-pt" tvg-id="PTBB70000925" tvg-chno="4754" tvg-name="Qwest TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PTBB70000925_20250114T082106SQUARE.png" group-title="PT",Qwest TV
-https://jmp2.uk/stvp-PTBB70000925
 #EXTINF:-1 channel-id="INBD2500016OR-in" tvg-id="INBD2500016OR" tvg-chno="1524" tvg-name="R Bangla" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBD2500016OR_20261013T051809SQUARE.png" group-title="India",R Bangla
 https://jmp2.uk/stvp-INBD2500016OR
 #EXTINF:-1 channel-id="ESBD2300003S5-es" tvg-id="ESBD2300003S5" tvg-chno="4807" tvg-name="Rabbids : La invasion" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD2300003S5_20251013T053506SQUARE.png" group-title="Spain",Rabbids : La invasion
