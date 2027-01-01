@@ -41,7 +41,7 @@ https://jmp2.uk/stvp-AT2300003IC
 https://jmp2.uk/stvp-AT2800001N5
 #EXTINF:-1 channel-id="ATBA3300018K1" tvg-id="ATBA3300018K1" tvg-chno="4571" tvg-name="Bloomberg TV+" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA3300018K1_20260421T123450SQUARE.png" group-title="News",Bloomberg TV+
 https://jmp2.uk/stvp-ATBA3300018K1
-#EXTINF:-1 channel-id="AT41000030J" tvg-id="AT41000030J" tvg-chno="4760" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/AT41000030J_20261201T055007.png" group-title="Travel",Christmas Vibes
+#EXTINF:-1 channel-id="AT41000030J" tvg-id="AT41000030J" tvg-chno="4760" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/AT41000030J_20261201T055007.png" group-title="Entertainment",Christmas Vibes
 https://jmp2.uk/stvp-AT41000030J
 #EXTINF:-1 channel-id="ATBD800001VA" tvg-id="ATBD800001VA" tvg-chno="4554" tvg-name="CNN" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD800001VA_20260609T041657SQUARE.png" group-title="News",CNN
 https://jmp2.uk/stvp-ATBD800001VA
@@ -289,7 +289,7 @@ https://jmp2.uk/stvp-AT14000022I
 https://jmp2.uk/stvp-AT3200012MN
 #EXTINF:-1 channel-id="ATBA3300010PU" tvg-id="ATBA3300010PU" tvg-chno="4673" tvg-name="Strongman Champions League" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA3300010PU_20250107T022226SQUARE.png" group-title="Sport",Strongman Champions League
 https://jmp2.uk/stvp-ATBA3300010PU
-#EXTINF:-1 channel-id="AT16000037C" tvg-id="AT16000037C" tvg-chno="4203" tvg-name="Talk?Now!" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/AT16000037C_20261208T055833.png" group-title="Talk",Talk?Now!
+#EXTINF:-1 channel-id="AT16000037C" tvg-id="AT16000037C" tvg-chno="4203" tvg-name="Talk?Now!" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/AT16000037C_20261208T055833.png" group-title="Educational",Talk?Now!
 https://jmp2.uk/stvp-AT16000037C
 #EXTINF:-1 channel-id="ATAJ700004UZ" tvg-id="ATAJ700004UZ" tvg-chno="4827" tvg-name="Teen Nick" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATAJ700004UZ_20250603T004826SQUARE.png" group-title="Kids",Teen Nick
 https://jmp2.uk/stvp-ATAJ700004UZ
