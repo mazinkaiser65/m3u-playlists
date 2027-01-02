@@ -307,7 +307,7 @@ https://jmp2.uk/stvp-USBD2500022U5
 https://jmp2.uk/stvp-USBA3800001E0
 #EXTINF:-1 channel-id="USAJ30000148W" tvg-id="USAJ30000148W" tvg-chno="1240" tvg-name="CINEVAULT" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USAJ30000148W_20260421T133423.png" group-title="Entertainment",CINEVAULT
 https://jmp2.uk/stvp-USAJ30000148W
-#EXTINF:-1 channel-id="USBB3200015M8" tvg-id="USBB3200015M8" tvg-chno="1245" tvg-name="CINEVAULT: Classics" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBB3200015M8_20260421T133902.png" group-title="Biography",CINEVAULT: Classics
+#EXTINF:-1 channel-id="USBB3200015M8" tvg-id="USBB3200015M8" tvg-chno="1245" tvg-name="CINEVAULT: Classics" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBB3200015M8_20260421T133902.png" group-title="Comedy",CINEVAULT: Classics
 https://jmp2.uk/stvp-USBB3200015M8
 #EXTINF:-1 channel-id="USAK3508709A" tvg-id="USAK3508709A" tvg-chno="1405" tvg-name="CINEVAULT: Westerns" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAK3508709A_20261116T193723SQUARE.png" group-title="Western & Classic TV",CINEVAULT: Westerns
 https://jmp2.uk/stvp-USAK3508709A
@@ -559,7 +559,7 @@ https://jmp2.uk/stvp-USAJ3400012FA
 https://jmp2.uk/stvp-US2000012KX
 #EXTINF:-1 channel-id="US200001137" tvg-id="US200001137" tvg-chno="1277" tvg-name="Genie K-Movie" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US200001137_20260819T010646SQUARE.png" group-title="Movies",Genie K-Movie
 https://jmp2.uk/stvp-US200001137
-#EXTINF:-1 channel-id="US350000563" tvg-id="US350000563" tvg-chno="2640" tvg-name="GET Comedy" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US350000563_20260421T143347.png" group-title="Sitcom",GET Comedy
+#EXTINF:-1 channel-id="US350000563" tvg-id="US350000563" tvg-chno="2640" tvg-name="GET Comedy" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US350000563_20260421T143347.png" group-title="Holiday",GET Comedy
 https://jmp2.uk/stvp-US350000563
 #EXTINF:-1 channel-id="USBD1200002PM" tvg-id="USBD1200002PM" tvg-chno="1455" tvg-name="get TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1200002PM_20260421T134200SQUARE.png" group-title="Western & Classic TV",get TV
 https://jmp2.uk/stvp-USBD1200002PM
@@ -691,7 +691,7 @@ https://jmp2.uk/stvp-US600002XZ
 https://jmp2.uk/stvp-USBC36000196C
 #EXTINF:-1 channel-id="US450001368" tvg-id="US450001368" tvg-chno="" tvg-name="KGUN 9 Tucson News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US450001368_20260421T134036.png" group-title="News",KGUN 9 Tucson News
 https://jmp2.uk/stvp-US450001368
-#EXTINF:-1 channel-id="USBD42000153D" tvg-id="USBD42000153D" tvg-chno="" tvg-name="KGW" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD42000153D_20260421T143952.png" group-title="Crime",KGW
+#EXTINF:-1 channel-id="USBD42000153D" tvg-id="USBD42000153D" tvg-chno="" tvg-name="KGW" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD42000153D_20260421T143952.png" group-title="News",KGW
 https://jmp2.uk/stvp-USBD42000153D
 #EXTINF:-1 channel-id="USBD42000100A" tvg-id="USBD42000100A" tvg-chno="" tvg-name="KHOU 11" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD42000100A_20260421T144053.png" group-title="News",KHOU 11
 https://jmp2.uk/stvp-USBD42000100A
@@ -877,7 +877,7 @@ https://jmp2.uk/stvp-USBC3900018K6
 https://jmp2.uk/stvp-USBD1700014QU
 #EXTINF:-1 channel-id="US4000065HN" tvg-id="US4000065HN" tvg-chno="" tvg-name="N+ Univision 24/7 Los Angeles" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US4000065HN_20261106T175019.png" group-title="News",N+ Univision 24/7 Los Angeles
 https://jmp2.uk/stvp-US4000065HN
-#EXTINF:-1 channel-id="US40000672P" tvg-id="US40000672P" tvg-chno="" tvg-name="N+ Univision 24/7 Nueva York" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US40000672P_20261106T175026.png" group-title="News",N+ Univision 24/7 Nueva York
+#EXTINF:-1 channel-id="US40000672P" tvg-id="US40000672P" tvg-chno="" tvg-name="N+ Univision 24/7 Nueva York" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US40000672P_20261106T175026.png" group-title="Entertainment",N+ Univision 24/7 Nueva York
 https://jmp2.uk/stvp-US40000672P
 #EXTINF:-1 channel-id="US2000014IC" tvg-id="US2000014IC" tvg-chno="3213" tvg-name="Naruto" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2000014IC_20260818T061229SQUARE.png" group-title="Anime & Gaming",Naruto
 https://jmp2.uk/stvp-US2000014IC
@@ -893,11 +893,11 @@ https://jmp2.uk/stvp-US1800015K5
 https://jmp2.uk/stvp-USBC3200005A0
 #EXTINF:-1 channel-id="USBC10000037I" tvg-id="USBC10000037I" tvg-chno="" tvg-name="NBC Boston News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC10000037I_20261125T213738.png" group-title="News",NBC Boston News
 https://jmp2.uk/stvp-USBC10000037I
-#EXTINF:-1 channel-id="USBC1500002OJ" tvg-id="USBC1500002OJ" tvg-chno="" tvg-name="NBC Chicago News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1500002OJ_20261125T214233.png" group-title="Community",NBC Chicago News
+#EXTINF:-1 channel-id="USBC1500002OJ" tvg-id="USBC1500002OJ" tvg-chno="" tvg-name="NBC Chicago News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1500002OJ_20261125T214233.png" group-title="News",NBC Chicago News
 https://jmp2.uk/stvp-USBC1500002OJ
-#EXTINF:-1 channel-id="USBC1500006LK" tvg-id="USBC1500006LK" tvg-chno="" tvg-name="NBC Connecticut News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1500006LK_20261125T213705.png" group-title="News",NBC Connecticut News
+#EXTINF:-1 channel-id="USBC1500006LK" tvg-id="USBC1500006LK" tvg-chno="" tvg-name="NBC Connecticut News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1500006LK_20261125T213705.png" group-title="Entertainment",NBC Connecticut News
 https://jmp2.uk/stvp-USBC1500006LK
-#EXTINF:-1 channel-id="USBC15000058Z" tvg-id="USBC15000058Z" tvg-chno="" tvg-name="NBC Dallas Fort Worth News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC15000058Z_20261125T213846.png" group-title="News",NBC Dallas Fort Worth News
+#EXTINF:-1 channel-id="USBC15000058Z" tvg-id="USBC15000058Z" tvg-chno="" tvg-name="NBC Dallas Fort Worth News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC15000058Z_20261125T213846.png" group-title="Community",NBC Dallas Fort Worth News
 https://jmp2.uk/stvp-USBC15000058Z
 #EXTINF:-1 channel-id="USBC1300007Z8" tvg-id="USBC1300007Z8" tvg-chno="" tvg-name="NBC Los Angeles News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1300007Z8_20260421T143634.png" group-title="News",NBC Los Angeles News
 https://jmp2.uk/stvp-USBC1300007Z8
@@ -911,7 +911,7 @@ https://jmp2.uk/stvp-USBB2200014DK
 https://jmp2.uk/stvp-USBC1500003VX
 #EXTINF:-1 channel-id="USBC3200006YA" tvg-id="USBC3200006YA" tvg-chno="" tvg-name="NBC San Diego News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3200006YA_20261125T213826.png" group-title="News",NBC San Diego News
 https://jmp2.uk/stvp-USBC3200006YA
-#EXTINF:-1 channel-id="USBC1500007HN" tvg-id="USBC1500007HN" tvg-chno="" tvg-name="NBC South Florida News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1500007HN_20260421T143650.png" group-title="News",NBC South Florida News
+#EXTINF:-1 channel-id="USBC1500007HN" tvg-id="USBC1500007HN" tvg-chno="" tvg-name="NBC South Florida News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1500007HN_20260421T143650.png" group-title="Community",NBC South Florida News
 https://jmp2.uk/stvp-USBC1500007HN
 #EXTINF:-1 channel-id="USBD420002446" tvg-id="USBD420002446" tvg-chno="2338" tvg-name="NBC Sports NOW" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD420002446_20250729T010447SQUARE.png" group-title="Sports & Outdoors",NBC Sports NOW
 https://jmp2.uk/stvp-USBD420002446
@@ -1331,31 +1331,31 @@ https://jmp2.uk/stvp-US4600011ZJ
 https://jmp2.uk/stvp-USBB1500001GD
 #EXTINF:-1 channel-id="US200111SU" tvg-id="US200111SU" tvg-chno="3013" tvg-name="Van Helsing" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US200111SU_20260421T141942SQUARE.png" group-title="Sci-Fi & Horror",Van Helsing
 https://jmp2.uk/stvp-US200111SU
-#EXTINF:-1 channel-id="USBC600003ZY" tvg-id="USBC600003ZY" tvg-chno="" tvg-name="Very Baltimore by WBAL-TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600003ZY_20261125T214022.png" group-title="News",Very Baltimore by WBAL-TV
+#EXTINF:-1 channel-id="USBC600003ZY" tvg-id="USBC600003ZY" tvg-chno="" tvg-name="Very Baltimore by WBAL-TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600003ZY_20261125T214022.png" group-title="Documentary",Very Baltimore by WBAL-TV
 https://jmp2.uk/stvp-USBC600003ZY
-#EXTINF:-1 channel-id="USBC6000095O" tvg-id="USBC6000095O" tvg-chno="" tvg-name="Very Carolina by WXII" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC6000095O_20261125T214026.png" group-title="News",Very Carolina by WXII
+#EXTINF:-1 channel-id="USBC6000095O" tvg-id="USBC6000095O" tvg-chno="" tvg-name="Very Carolina by WXII" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC6000095O_20261125T214026.png" group-title="Cooking",Very Carolina by WXII
 https://jmp2.uk/stvp-USBC6000095O
 #EXTINF:-1 channel-id="USBC210001762" tvg-id="USBC210001762" tvg-chno="" tvg-name="Very Iowa by KCCI" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC210001762_20261125T213919.png" group-title="News",Very Iowa by KCCI
 https://jmp2.uk/stvp-USBC210001762
-#EXTINF:-1 channel-id="USBC60000489" tvg-id="USBC60000489" tvg-chno="" tvg-name="Very Kansas City by KMBC/KCWE" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC60000489_20261125T213822.png" group-title="News",Very Kansas City by KMBC/KCWE
+#EXTINF:-1 channel-id="USBC60000489" tvg-id="USBC60000489" tvg-chno="" tvg-name="Very Kansas City by KMBC/KCWE" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC60000489_20261125T213822.png" group-title="Documentary",Very Kansas City by KMBC/KCWE
 https://jmp2.uk/stvp-USBC60000489
 #EXTINF:-1 channel-id="USBC21000187L" tvg-id="USBC21000187L" tvg-chno="" tvg-name="Very Maine by WMTW" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC21000187L_20261125T213646.png" group-title="Documentary",Very Maine by WMTW
 https://jmp2.uk/stvp-USBC21000187L
-#EXTINF:-1 channel-id="USBC600005A0" tvg-id="USBC600005A0" tvg-chno="" tvg-name="Very Milwaukee by WISN 12" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600005A0_20261125T214123.png" group-title="News",Very Milwaukee by WISN 12
+#EXTINF:-1 channel-id="USBC600005A0" tvg-id="USBC600005A0" tvg-chno="" tvg-name="Very Milwaukee by WISN 12" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600005A0_20261125T214123.png" group-title="Hobbies",Very Milwaukee by WISN 12
 https://jmp2.uk/stvp-USBC600005A0
 #EXTINF:-1 channel-id="USBC600007NW" tvg-id="USBC600007NW" tvg-chno="" tvg-name="Very New Mexico by KOAT" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600007NW_20261125T213734.png" group-title="News",Very New Mexico by KOAT
 https://jmp2.uk/stvp-USBC600007NW
 #EXTINF:-1 channel-id="USBC600006OO" tvg-id="USBC600006OO" tvg-chno="" tvg-name="Very Oklahoma by KOCO" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600006OO_20261125T214407.png" group-title="News",Very Oklahoma by KOCO
 https://jmp2.uk/stvp-USBC600006OO
-#EXTINF:-1 channel-id="USBC3600017DT" tvg-id="USBC3600017DT" tvg-chno="" tvg-name="Very Orlando by WESH 2" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3600017DT_20260727T081010.png" group-title="News",Very Orlando by WESH 2
+#EXTINF:-1 channel-id="USBC3600017DT" tvg-id="USBC3600017DT" tvg-chno="" tvg-name="Very Orlando by WESH 2" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3600017DT_20260727T081010.png" group-title="Documentary",Very Orlando by WESH 2
 https://jmp2.uk/stvp-USBC3600017DT
 #EXTINF:-1 channel-id="USBC600008HZ" tvg-id="USBC600008HZ" tvg-chno="" tvg-name="Very Pennsylvania by WGAL" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600008HZ_20261125T214031.png" group-title="Documentary",Very Pennsylvania by WGAL
 https://jmp2.uk/stvp-USBC600008HZ
-#EXTINF:-1 channel-id="USBC3600018E1" tvg-id="USBC3600018E1" tvg-chno="" tvg-name="Very Pittsburgh by WTAE" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3600018E1_20260727T081004.png" group-title="News",Very Pittsburgh by WTAE
+#EXTINF:-1 channel-id="USBC3600018E1" tvg-id="USBC3600018E1" tvg-chno="" tvg-name="Very Pittsburgh by WTAE" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3600018E1_20260727T081004.png" group-title="Cooking",Very Pittsburgh by WTAE
 https://jmp2.uk/stvp-USBC3600018E1
 #EXTINF:-1 channel-id="USBC600002A6" tvg-id="USBC600002A6" tvg-chno="" tvg-name="Very Sacramento by KCRA" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600002A6_20260727T081047.png" group-title="News",Very Sacramento by KCRA
 https://jmp2.uk/stvp-USBC600002A6
-#EXTINF:-1 channel-id="USBC3600016PW" tvg-id="USBC3600016PW" tvg-chno="" tvg-name="Very South Florida by WPBF" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3600016PW_20260727T081016.png" group-title="Cooking",Very South Florida by WPBF
+#EXTINF:-1 channel-id="USBC3600016PW" tvg-id="USBC3600016PW" tvg-chno="" tvg-name="Very South Florida by WPBF" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3600016PW_20260727T081016.png" group-title="News",Very South Florida by WPBF
 https://jmp2.uk/stvp-USBC3600016PW
 #EXTINF:-1 channel-id="USBD300011KQ" tvg-id="USBD300011KQ" tvg-chno="4388" tvg-name="Vevo '70s" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD300011KQ_20260303T094202SQUARE.png" group-title="Music",Vevo '70s
 https://jmp2.uk/stvp-USBD300011KQ
@@ -1423,7 +1423,7 @@ https://jmp2.uk/stvp-USBC1500009LD
 https://jmp2.uk/stvp-USAJ3400014LK
 #EXTINF:-1 channel-id="USBC3200020QF" tvg-id="USBC3200020QF" tvg-chno="1420" tvg-name="Western Bound" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3200020QF_20250623T224734SQUARE.png" group-title="Western & Classic TV",Western Bound
 https://jmp2.uk/stvp-USBC3200020QF
-#EXTINF:-1 channel-id="USBD3500046GS" tvg-id="USBD3500046GS" tvg-chno="" tvg-name="WFAA" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD3500046GS_20260421T144227.png" group-title="Comedy",WFAA
+#EXTINF:-1 channel-id="USBD3500046GS" tvg-id="USBD3500046GS" tvg-chno="" tvg-name="WFAA" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD3500046GS_20260421T144227.png" group-title="Documentary",WFAA
 https://jmp2.uk/stvp-USBD3500046GS
 #EXTINF:-1 channel-id="US3300001TG" tvg-id="US3300001TG" tvg-chno="" tvg-name="WFMY News 2" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3300001TG_20260421T143927.png" group-title="News",WFMY News 2
 https://jmp2.uk/stvp-US3300001TG
@@ -1551,7 +1551,7 @@ https://jmp2.uk/stvp-US300004UN
 https://jmp2.uk/stvp-USBC1000013YH
 #EXTINF:-1 channel-id="US3200006RV" tvg-id="US3200006RV" tvg-chno="" tvg-name="WSBT News South Bend" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3200006RV_20260421T143939.png" group-title="News",WSBT News South Bend
 https://jmp2.uk/stvp-US3200006RV
-#EXTINF:-1 channel-id="USBC1000017D8" tvg-id="USBC1000017D8" tvg-chno="" tvg-name="WSOC Charlotte" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1000017D8_20261125T214058.png" group-title="News",WSOC Charlotte
+#EXTINF:-1 channel-id="USBC1000017D8" tvg-id="USBC1000017D8" tvg-chno="" tvg-name="WSOC Charlotte" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1000017D8_20261125T214058.png" group-title="Community",WSOC Charlotte
 https://jmp2.uk/stvp-USBC1000017D8
 #EXTINF:-1 channel-id="US3200007XN" tvg-id="US3200007XN" tvg-chno="" tvg-name="WTOV News Steubenville" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3200007XN_20261125T214341.png" group-title="News",WTOV News Steubenville
 https://jmp2.uk/stvp-US3200007XN
