@@ -5103,6 +5103,8 @@ https://jmp2.uk/stvp-AE3000036R
 https://jmp2.uk/stvp-AU900006T4
 #EXTINF:-1 channel-id="EG300001WE-eg" tvg-id="EG300001WE" tvg-chno="4101" tvg-name="France 24" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/EG300001WE_20250811T172915SQUARE.png" group-title="EG",France 24
 https://jmp2.uk/stvp-EG300001WE
+#EXTINF:-1 channel-id="FR2600013P5-fr" tvg-id="FR2600013P5" tvg-chno="4558" tvg-name="France 24" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2600013P5_20261117T042244SQUARE.png" group-title="France",France 24
+https://jmp2.uk/stvp-FR2600013P5
 #EXTINF:-1 channel-id="NZ21000036Y-nz" tvg-id="NZ21000036Y" tvg-chno="1020" tvg-name="France 24" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZ21000036Y_20260812T031427SQUARE.png" group-title="NZ",France 24
 https://jmp2.uk/stvp-NZ21000036Y
 #EXTINF:-1 channel-id="PH2800003TP-ph" tvg-id="PH2800003TP" tvg-chno="4122" tvg-name="France 24" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PH2800003TP_20260812T013429SQUARE.png" group-title="PH",France 24
@@ -6343,6 +6345,8 @@ https://jmp2.uk/stvp-NOBD4700002J9
 https://jmp2.uk/stvp-NZBD1800006F2
 #EXTINF:-1 channel-id="SEBD4700002U2-se" tvg-id="SEBD4700002U2" tvg-chno="4418" tvg-name="MagellanTV Wildest" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SEBD4700002U2_20261102T071043SQUARE.png" group-title="Sweden",MagellanTV Wildest
 https://jmp2.uk/stvp-SEBD4700002U2
+#EXTINF:-1 channel-id="IN3900003LA-in" tvg-id="IN3900003LA" tvg-chno="1537" tvg-name="Malai Murasu Seithikal" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3900003LA_20260623T015237SQUARE.png" group-title="India",Malai Murasu Seithikal
+https://jmp2.uk/stvp-IN3900003LA
 #EXTINF:-1 channel-id="BRBD1700009UV-br" tvg-id="BRBD1700009UV" tvg-chno="2089" tvg-name="Malhação Fast" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BRBD1700009UV_20260422T005832SQUARE.png" group-title="Brazil",Malhação Fast
 https://jmp2.uk/stvp-BRBD1700009UV
 #EXTINF:-1 channel-id="AE1700010HD-ae" tvg-id="AE1700010HD" tvg-chno="4055" tvg-name="Manchester City" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/AE1700010HD_20261208T055648.png" group-title="AE",Manchester City
@@ -6953,8 +6957,6 @@ https://jmp2.uk/stvp-INBD2500009DK
 https://jmp2.uk/stvp-INBD1300010WP
 #EXTINF:-1 channel-id="INBD2500012V1-in" tvg-id="INBD2500012V1" tvg-chno="1552" tvg-name="News18 Kannada" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBD2500012V1_20260623T015438SQUARE.png" group-title="India",News18 Kannada
 https://jmp2.uk/stvp-INBD2500012V1
-#EXTINF:-1 channel-id="INBD25000225G-in" tvg-id="INBD25000225G" tvg-chno="1562" tvg-name="News18 Keralam" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBD25000225G_20260623T015444SQUARE.png" group-title="India",News18 Keralam
-https://jmp2.uk/stvp-INBD25000225G
 #EXTINF:-1 channel-id="INBD2500013ID-in" tvg-id="INBD2500013ID" tvg-chno="1530" tvg-name="News18 Odia" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBD2500013ID_20260623T015450SQUARE.png" group-title="India",News18 Odia
 https://jmp2.uk/stvp-INBD2500013ID
 #EXTINF:-1 channel-id="INBD2500017JZ-in" tvg-id="INBD2500017JZ" tvg-chno="1496" tvg-name="News18 Punjab Haryana" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBD2500017JZ_20260623T015456SQUARE.png" group-title="India",News18 Punjab Haryana
@@ -9157,12 +9159,6 @@ https://jmp2.uk/stvp-SE2600004HS
 https://jmp2.uk/stvp-FRBA3300046W4
 #EXTINF:-1 channel-id="BRBB4100009N6-br" tvg-id="BRBB4100009N6" tvg-chno="2442" tvg-name="Trace Brasil" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BRBB4100009N6_20260128T010214SQUARE.png" group-title="Brazil",Trace Brasil
 https://jmp2.uk/stvp-BRBB4100009N6
-#EXTINF:-1 channel-id="ESBA3300042Y6-es" tvg-id="ESBA3300042Y6" tvg-chno="4694" tvg-name="Trace Latina" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA3300042Y6_20241022T051129SQUARE.png" group-title="Spain",Trace Latina
-https://jmp2.uk/stvp-ESBA3300042Y6
-#EXTINF:-1 channel-id="ITBA3300042HE-it" tvg-id="ITBA3300042HE" tvg-chno="4707" tvg-name="Trace Latina" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBA3300042HE_20241022T043641SQUARE.png" group-title="Italy",Trace Latina
-https://jmp2.uk/stvp-ITBA3300042HE
-#EXTINF:-1 channel-id="CHBC800003LH-ch" tvg-id="CHBC800003LH" tvg-chno="4751" tvg-name="Trace Latina [FR]" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBC800003LH_20250107T031536SQUARE.png" group-title="Switzerland",Trace Latina [FR]
-https://jmp2.uk/stvp-CHBC800003LH
 #EXTINF:-1 channel-id="IN8000085E-in" tvg-id="IN8000085E" tvg-chno="1924" tvg-name="TRACE Sport Stars" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN8000085E_20260623T015705SQUARE.png" group-title="India",TRACE Sport Stars
 https://jmp2.uk/stvp-IN8000085E
 #EXTINF:-1 channel-id="NZBC900019CC-nz" tvg-id="NZBC900019CC" tvg-chno="1475" tvg-name="Trace Sport Stars" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZBC900019CC_20260812T032003SQUARE.png" group-title="NZ",Trace Sport Stars
@@ -10205,8 +10201,6 @@ https://jmp2.uk/stvp-KR4100001LW
 https://jmp2.uk/stvp-KR7000044K
 #EXTINF:-1 channel-id="KR3800001FI-kr" tvg-id="KR3800001FI" tvg-chno="505" tvg-name="숏폼 드라마" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/KR3800001FI_20261203T011730.png" group-title="South Korea",숏폼 드라마
 https://jmp2.uk/stvp-KR3800001FI
-#EXTINF:-1 channel-id="KR44000010Y-kr" tvg-id="KR44000010Y" tvg-chno="822" tvg-name="스크린골프존" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR44000010Y_20260422T014046SQUARE.png" group-title="South Korea",스크린골프존
-https://jmp2.uk/stvp-KR44000010Y
 #EXTINF:-1 channel-id="KR1200002QR-kr" tvg-id="KR1200002QR" tvg-chno="632" tvg-name="신병 1, 2 몰아보기" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR1200002QR_20260805T003646SQUARE.png" group-title="South Korea",신병 1 2 몰아보기
 https://jmp2.uk/stvp-KR1200002QR
 #EXTINF:-1 channel-id="KR2000007LI-kr" tvg-id="KR2000007LI" tvg-chno="631" tvg-name="신병 3" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR2000007LI_20260805T003652SQUARE.png" group-title="South Korea",신병 3
